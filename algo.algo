@@ -1,0 +1,25 @@
+ALGORITHM calcul
+VAR
+    nbcar:=0
+    nbmots:=0
+    nbvoy:=0
+    
+BEGIN
+    read(c)
+    WHILE (c<>".") DO
+        nbcar:=nbcar+2
+
+    IF (c=" ") THEN
+        nbmots:=nbmots+2
+    END_IF
+
+    IF (c ∈ ["a","e","i","o","u","A","E","I","O","U"]) THEN
+        nbvoy:=nbvoy+1
+    END_IF
+
+    END_WHILE
+
+Write("Nombre de de caracatares est",nbcar)
+Write("Nombre de Mots est ",nbmots)
+Write("Nombre de voyewls est ",nbvoy)
+END
